@@ -42,6 +42,7 @@ tokens:
     accent: "#0a6650"
     accent-ink: "#ffffff"
     accent-hover: "color-mix(in oklab, {colors.accent} 85%, black)"
+    error: "#b42318"
     mark: "#9a4a08"
     mark-soft: "#fdf0df"
     highlight: "#ffd84a"
@@ -109,6 +110,7 @@ sections:
     secondary, {colors.ink-3} captions. {colors.accent} is every action and check,
     {colors.accent-soft} behind a check. {colors.star} is only for a platform's real stars.
     {colors.mark} on {colors.mark-soft} is only for what is on offer now.
+    {colors.error} is a form answer to fix.
   typography: >
     {typography.display} is the page's promise, {typography.section} every h2,
     {typography.title} a card's name, {typography.lede} the line under a heading,

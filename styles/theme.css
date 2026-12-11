@@ -27,6 +27,7 @@
   --color-accent: #0a6650;
   --color-accent-ink: #ffffff;
   --color-accent-hover: color-mix(in oklab, var(--color-accent) 85%, black);
+  --color-error: #b42318;
   --color-mark: #9a4a08;
   --color-mark-soft: #fdf0df;
   --color-highlight: #ffd84a;

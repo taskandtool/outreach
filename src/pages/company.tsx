@@ -314,9 +314,9 @@ function RequestBand({ c }: { c: Company }) {
           <SpamFields stamp="" />
           <div class="grid gap-4 sm:grid-cols-2">
             <label class="text-label font-semibold">Your name<input name="name" required autocomplete="name" class={input} /></label>
-            <label class="text-label font-semibold">Phone<input name="phone" type="tel" required autocomplete="tel" class={input} /></label>
+            <label class="text-label font-semibold">Phone<input name="phone" type="tel" required autocomplete="tel" placeholder="(555) 555-0123" class={input} /></label>
             <label class="text-label font-semibold">Email <span class="font-normal text-ink-3">(optional)</span><input name="email" type="email" autocomplete="email" class={input} /></label>
-            <label class="text-label font-semibold">ZIP code <span class="font-normal text-ink-3">(optional)</span><input name="zip" inputmode="numeric" maxlength={5} autocomplete="postal-code" class={input} /></label>
+            <label class="text-label font-semibold">ZIP code <span class="font-normal text-ink-3">(optional)</span><input name="zip" inputmode="numeric" maxlength={5} pattern="[0-9]{5}" title="A 5-digit ZIP code" autocomplete="postal-code" class={input} /></label>
             <label class="text-label font-semibold sm:col-span-2">What do you need?<textarea name="need" required rows={3} class={`${input} py-2`} /></label>
           </div>
           <button class={`${CTA} mt-5 w-full`}>{free ? "Get my free estimate" : "Send my request"}</button>
