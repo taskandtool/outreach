@@ -168,7 +168,7 @@ if (cmd === "google") {
   const held = connections()["google-places"];
   const base = process.env.GOOGLE_PLACES_API_URL ?? (held ? `${String(env.PHOENIX_URL ?? "").replace(/\/+$/, "")}/api/machine/gateway/${held}` : "https://places.googleapis.com");
   const key = held ? env.MACHINE_TOKEN : process.env.GOOGLE_PLACES_API_KEY;
-  if (!key) fail("images google: no Google Places connection", "python3 ~/tools/taskandtool.py request-connection google-places");
+  if (!key) fail("images google: no Google Places connection", 'python3 ~/tools/taskandtool.py request-connection google-places --why "Fetch each company\'s photos from its Google listing"');
   const out = join(dir, "photos");
   mkdirSync(out, { recursive: true });
   const credits = readJson(join(out, "credits.json"), {});

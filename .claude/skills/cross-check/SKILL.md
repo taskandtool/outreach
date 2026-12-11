@@ -7,8 +7,8 @@ description: "Spot-checks company pages against live sources, and handles a busi
 
 Done when what you could fix is fixed and logged, and what needs a person is in one deliverable.
 
-First read `raw/audit/_latest.json` and the end of `log.md`. In the monthly job, stop early if
-nothing has changed and nothing is wrong.
+First read the end of `log.md`. In the monthly job, stop early if nothing has changed and nothing
+is wrong.
 
 1. **Spot-check.** Pick ten companies at random from those `data/pages.json` marks ready. For each,
    open a few facts' `url` and compare: guarantee conditions, whether an offer is current, whose a
