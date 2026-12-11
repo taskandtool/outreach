@@ -35,9 +35,7 @@ use these classes on every page. Define every role in the record:
 `npm run apply-design` names any role the base stylesheet reads and the
 record lacks.
 
-The last column shows how the library's Claret system would map.
-
-| Role | What it is | Claret would map |
+| Role | What it is | A restaurant system would map |
 |---|---|---|
 | `canvas` | the page ground | `cloth` |
 | `surface` | a raised card or framed visual | `cloth` |

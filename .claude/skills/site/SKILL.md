@@ -33,4 +33,4 @@ Rules for the page. `npm run check` tests some of them:
   shows only 4 and 5 star reviews, say so on the band. Show a complaint only as a trend.
 - Render source text only as text: never `raw()` it. A link is web, mail or phone.
 - Write plain labels and plain benefits. Then read the page cold against
-  `.claude/skills/tropes/references/copy.md` for what the script misses.
+  the `tropes` skill for what the script misses.
